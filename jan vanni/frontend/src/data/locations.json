@@ -1,0 +1,16 @@
+{
+  "Haryana": ["Gurgaon", "Faridabad", "Panipat", "Ambala", "Karnal"],
+  "Delhi": ["North Delhi", "South Delhi", "West Delhi", "East Delhi", "New Delhi"],
+  "Maharashtra": ["Mumbai", "Pune", "Nagpur", "Thane", "Nashik"],
+  "Karnataka": ["Bangalore Urban", "Bangalore Rural", "Mysore", "Hubli", "Mangalore"],
+  "Gujarat": ["Ahmedabad", "Surat", "Vadodara", "Rajkot"],
+  "Uttar Pradesh": ["Lucknow", "Noida", "Ghaziabad", "Kanpur", "Agra"],
+  "Tamil Nadu": ["Chennai", "Coimbatore", "Madurai", "Trichy"],
+  "West Bengal": ["Kolkata", "Howrah", "Asansol", "Durgapur", "Siliguri"],
+  "Kerala": ["Trivandrum", "Kochi", "Kozhikode", "Thrissur", "Kollam"],
+  "Rajasthan": ["Jaipur", "Jodhpur", "Udaipur", "Kota", "Ajmer"],
+  "Punjab": ["Ludhiana", "Amritsar", "Jalandhar", "Patiala", "Bathinda"],
+  "Andhra Pradesh": ["Visakhapatnam", "Vijayawada", "Guntur", "Nellore", "Tirupati"],
+  "Bihar": ["Patna", "Gaya", "Bhagalpur", "Muzaffarpur", "Purnia"],
+  "Madhya Pradesh": ["Indore", "Bhopal", "Jabalpur", "Gwalior", "Ujjain"]
+}
